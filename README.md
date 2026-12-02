@@ -24,7 +24,7 @@ Requisiti: Windows 10 o 11 a 64 bit. Non servono permessi di amministratore né 
 
 ## 🔄 Aggiornamenti
 
-Automatici. Il programma controlla all'avvio e ogni 30 minuti (oppure *File → Cerca aggiornamenti*) e chiede se aggiornare:
+Automatici. Il programma controlla all'avvio e ogni 30 minuti (oppure *Impostazioni → Cerca aggiornamenti*, o l'icona accanto alla versione in basso a destra) e chiede se aggiornare:
 
 - **Aggiorna ora**: si chiude e si riapre aggiornato in pochi secondi;
 - **No**: l'aggiornamento viene installato alla prossima apertura.
@@ -34,3 +34,4 @@ La versione installata è indicata in basso a destra nella finestra (es. `v1.0.1
 ## ❌ Disinstallazione
 
 *Impostazioni di Windows → App → App installate → Gestione Pedane → Disinstalla.*
+
